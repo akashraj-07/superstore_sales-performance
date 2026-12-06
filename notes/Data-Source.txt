@@ -1,0 +1,15 @@
+Dataset: Superstore Sales Dataset
+Format: CSV
+Downloaded from: Kaggle (the exact dataset page and creator attribution were not recorded)
+
+The included file contains 9,994 rows and 21 columns. It includes order and ship dates, customer, product, region, sales, quantity, discount, and profit fields.
+
+Verified from the included CSV:
+- Order dates: January 4, 2011 through December 31, 2014
+- 5,009 distinct orders
+- 793 distinct customers
+- 1,871 rows with negative profit (order lines, not distinct orders)
+- Total sales: $2,297,200.86
+- Total profit: $286,397.02
+
+Before public redistribution, locate the original Kaggle dataset page, confirm its license and attribution requirements, and add the source URL and creator.
