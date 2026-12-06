@@ -38,14 +38,3 @@ These totals were recalculated from the local CSV. The row count and date covera
 ## SQL setup
 
 The SQL script expects the CSV to have been loaded into a PostgreSQL table named `public.superstore_orders`, with column names normalized to the snake_case names used in the queries (for example, `Order Date` to `order_date`). The script contains analysis queries; it does not create the table or load the CSV. Ensure `order_date` is a date and `sales`, `profit`, and `discount` are numeric before running it.
-
-## Data source
-
-The project note identifies Kaggle as the download source, but does not provide the dataset page URL or creator attribution. The source CSV is kept locally and should be omitted from the public upload until its license and attribution requirements are confirmed. Add the original dataset page and any required attribution here before publishing the data.
-
-## Sharing checklist
-
-1. Use `dashboard-preview.png` as the screenshot for the post.
-2. Link the public repository or portfolio page after publishing it.
-3. Include the dataset source page and attribution when known.
-4. Avoid claiming causal effects from the discount comparison.
